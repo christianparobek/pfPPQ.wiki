@@ -9,4 +9,4 @@ I blasted a read with no variants relative to 3D7:
     # returns a mito read with variants
     samtools view /proj/julianog/users/ChristianP/cambodiaWGS/pf/aln/KP073.realn.bam | grep "HWI-ST218:464:C6730ANXX:5:1103:20099:42811"
 
-When BLASTed, the read with no variants returns 100% matched to numerous _P. falciparum_ isolates. However, when I BLAST one of the reads with numerous variants, it returns 100% matched to numerous _P. spp._, including _P. vivax_ and _P. cynomolgi_. This bears further investigation, but at the very least, from eyeballing the pileups in IGV, I can say that the _P. falciparum_ reads do not have systematic variants.
+When BLASTed, the read with no variants returns 100% matched to numerous _P. falciparum_ isolates. However, when I BLAST one of the reads with numerous variants, it returns 100% matched to numerous _P. spp._, including _P. vivax_ and _P. cynomolgi_. This bears further investigation, but at the very least, from eyeballing the pileups in IGV, I can say that the _P. falciparum_ reads do not have systematic variants, meaning that they are wildtype.
