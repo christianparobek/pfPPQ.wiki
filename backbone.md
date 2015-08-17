@@ -1,0 +1,18 @@
+We'd like to look at the loci that Miotto [identified](http://www.nature.com/ng/journal/v47/n3/fig_tab/ng.3189_T3.html) to comprise a genetic backbone on which artR alleles in Kelch arise. These are the loci he identified:
+
+    Pf3D7_13_v3:748387-748971
+    Pf3D7_14_v3:1954601-1957675
+    Pf3D7_14_v3:2480440-2481916
+    Pf3D7_10_v3:487252-491828
+
+| Locus | Chr | Site | Change |
+|:-:|:-:|:-:|:-:|
+| _mdr2_ | Pf3D7_14_v3 | 1956225 | G->A |
+| _arps10_ | Pf3D7_14_v3 | 2481070 | G->A |
+| _crt_ | Pf3D7_07_v3 | 405362 | A->G |
+| _crt_ | Pf3D7_07_v3 | 405600 |  T->C |
+| _fd_ | Pf3D7_13_v3 | 748395 | G->A |
+| _pph_ | Pf3D7_10_v3 | 490720 | G->C |
+
+
+
