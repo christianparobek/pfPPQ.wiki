@@ -1,4 +1,4 @@
-We'd like to look at the loci that Miotto [identified](http://www.nature.com/ng/journal/v47/n3/fig_tab/ng.3189_T3.html) to comprise a genetic backbone on which artR alleles in Kelch arise. These are the loci he identified:
+We'd like to look at the loci that Miotto [identified](http://www.nature.com/ng/journal/v47/n3/fig_tab/ng.3189_T3.html) to comprise a genetic backbone on which artR alleles in Kelch arise. Here are the loci:
 
 | Locus | Chr | Site | Change | Gene |
 |:-:|:-:|:-:|:-:|:-:|
@@ -9,5 +9,5 @@ We'd like to look at the loci that Miotto [identified](http://www.nature.com/ng/
 | _fd_ | Pf3D7_13_v3 | 748395 | G -> A | Pf3D7_13_v3:748387-748971 |
 | _pph_ | Pf3D7_10_v3 | 490720 | G -> C | Pf3D7_10_v3:487252-491828 |
 
-
+Genotype these genes using `HaplotypeCaller`, and search for  
 
