@@ -9,5 +9,24 @@ We'd like to look at the loci that Miotto [identified](http://www.nature.com/ng/
 | _fd_ | Pf3D7_13_v3 | 748395 | G -> A | Pf3D7_13_v3:748387-748971 |
 | _pph_ | Pf3D7_10_v3 | 490720 | G -> C | Pf3D7_10_v3:487252-491828 |
 
-Genotype these genes using `HaplotypeCaller`, and search for  
+Genotype these genes using `HaplotypeCaller`, and search for SNPs at these sites:
+
+    for indiv in `cat our_goods_5x@60%.list`
+    do
+    
+    echo ${indiv:51:5} | tr '\n' '\t' # remove newline
+    grep "1956225\|2481070\|405362\|405600\|748395\|490720" variants/${indiv:51:5}.vcf | cut -d$'\t' -f2 | tr '\n' '\t'
+    echo # add a newline
+    
+    done > backbone.txt
+
+Then intersect this genotype data with the groupings data, using `R`:
+
+    groups <- read.table("four_groups_v2.txt", header=TRUE)
+    backbone <- read.table("backbone.txt", sep='\t', na.strings='')
+    
+    # Want to sort "backbone" by second column of "groups"
+    backbone <- backbone[order(match(backbone[,1], groups[,2])),]
+    
+    cbind(groups, backbone)
 
