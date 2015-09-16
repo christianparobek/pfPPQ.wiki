@@ -1,0 +1,1 @@
+Similar to the PfKelch SNP calling. Except here we're looking for a microindel. According to snpEff and GATK, many samples have it. Made a multifasta and downloading into MEGA to analyze.
