@@ -7,3 +7,4 @@ I am contributing several pieces to this study:
 * [PfMDR6 Repeats](https://github.com/christianparobek/pfPPQ/wiki/mdr6) - Does the number of _pfmdr6_ repeats correlate with PPQ IC50?
 * [Cytochrome B](https://github.com/christianparobek/pfPPQ/wiki/cytB) - Does _cytochrome B_ genotype correlate with MQ IC50?
 * [Miotto Backbone](https://github.com/christianparobek/pfPPQ/wiki/backbone) - How does our IC50 data fit against genetic structure and against the Miotto _P. falciparum_ artemisinin-resistant genetic backbone. 
+* [dadi](https://github.com/christianparobek/pfPPQ/wiki/backbone) - Population modeling using dadi software.
