@@ -8,3 +8,4 @@ I am contributing several pieces to this study:
 * [Cytochrome B](https://github.com/christianparobek/pfPPQ/wiki/cytB) - Does _cytochrome B_ genotype correlate with MQ IC50?
 * [Miotto Backbone](https://github.com/christianparobek/pfPPQ/wiki/backbone) - How does our IC50 data fit against genetic structure and against the Miotto _P. falciparum_ artemisinin-resistant genetic backbone. 
 * [dadi](https://github.com/christianparobek/pfPPQ/wiki/dadi) - Population modeling using dadi software.
+* [PC2 SNPs](https://github.com/christianparobek/pfPPQ/wiki/pc2_snps) - Which loadings/variants explain the genetic difference between CP3 and CP4.
