@@ -13,8 +13,9 @@ grep "^#" cp4.snps.recode.vcf > cp4.snps.vcf
 grep -P "\t1:" cp4.snps.recode.vcf >> cp4.snps.vcf
 
 ## Then, compare my PC2 SNPs to my CP4 SNPs (sorry the naming is so similar)
-
-
+bedtools -a pc2_snps.nonsyn -b ../variants/cp4.snps.vcf
+bedtools intersect -a pc2_snps.nonsyn -b ../variants/cp4.snps.vcf > pc2_snps_mut_in_cp4.txt
 ```
 
+So, this takes us from 7228 total SNPs, down to ~3200 CP4 SNPs, and from ~1000 PrinComp2 SNPs to ~600 non-synonymous SNPs to ~300 non-synonymous SNPs that are "mutant" (i.e. non-3D7) in CP4.
 
