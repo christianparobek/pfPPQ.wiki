@@ -30,4 +30,7 @@ Then intersect this genotype data with the groupings data, using `R`:
     
     cbind(groups, backbone)
 
-We were also asked whether our genomes contained the mutations identified in Menard et al. (PMID: 26695060). To make doubly sure that these were not in our samples, I made the folder `menard_crt_snps`, subsetted bams to just CRT on Kure, then downloaded locally to examine the files visually in IGV on my own desktop.
+We were also asked whether our genomes contained the mutations identified in Menard et al. (PMID: 26695060). To make doubly sure that these were not in our samples, I made the folder `menard_crt_snps`, subsetted bams to just CRT on Kure, then downloaded locally to examine the files visually in IGV on my own desktop. These were residues 97, 343 and 353. Here's some more info on them (residue #, nucleotide #, chromosome position, encompassing sequence):
+97 -> 291 -> 403513 -> CACAACTTT
+343 -> 1029 -> 404251 -> CCATGACA
+353 -> 1059 -> 404281 -> AAGGTCCA
